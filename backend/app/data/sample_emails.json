@@ -1,0 +1,12 @@
+{
+  "default": [
+    {
+      "subject": "Salary Slip",
+      "body": "This is confidential. Your SSN is 123-45-6789."
+    },
+    {
+      "subject": "Payment",
+      "body": "Your card number is 1234-5678-9012-3456. Don't share it."
+    }
+  ]
+}
